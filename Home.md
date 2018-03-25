@@ -1,6 +1,6 @@
 # Welcome to the open-programmer-firmware wiki!
 
-## USB & HID firmware (v0.10.0)
+## USB & HID firmware
 
 In order to use the USB interface included in some PIC devices we need a firmware that implements one of the classes defined by the USB consortium or a new one; I opted for the HID class, which is supported natively by all operating systems and so doesn't need any driver. Maximum allowed speed is 64KB/s, although with my application I measured something in the range 20-40 KB/s, certainly enough to program devices with memory of 100KB at most.
 
